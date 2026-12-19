@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b3d5c">
+  <meta name="color-scheme" content="light">
+  <title>Whiteface Trails</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Whiteface Trails</div>
+    <div class="summary" id="summary">Loading…</div>
+    <nav class="links">
+      <a href="https://brokkssmidja.github.io/whiteface-weather/">Weather</a>
+      <a href="https://whiteface.com/mountain/conditions/">Official Conditions</a>
+    </nav>
+  </header>
+
+  <div class="shell">
+    <section class="map-pane">
+      <div id="map"></div>
+      <div class="filters" id="filters">
+        <button type="button" class="pill" data-filter="openOnly">Open only</button>
+        <button type="button" class="pill" data-filter="groomed">Groomed</button>
+        <button type="button" class="pill diff easier on" data-diff="easier" title="Easier">●</button>
+        <button type="button" class="pill diff more_difficult on" data-diff="more_difficult" title="More Difficult">■</button>
+        <button type="button" class="pill diff most_difficult on" data-diff="most_difficult" title="Most Difficult">◆</button>
+        <button type="button" class="pill diff expert on" data-diff="expert" title="Expert Only">◆◆</button>
+      </div>
+      <aside class="card" id="card" hidden></aside>
+      <div class="attrib">© OpenStreetMap contributors</div>
+    </section>
+
+    <aside class="list-pane" id="listPane">
+      <div class="list-head">
+        <input id="search" type="search" placeholder="Search" autocomplete="off">
+        <select id="sort" aria-label="Sort">
+          <option value="area">Area</option>
+          <option value="open">Open</option>
+          <option value="name">Name</option>
+          <option value="difficulty">Difficulty</option>
+        </select>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close list">Map</button>
+      </div>
+      <div class="list" id="list"></div>
+    </aside>
+  </div>
+
+  <button type="button" class="drawer-toggle" id="drawerToggle">Lifts &amp; Trails</button>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "center": [
+    -73.88679185,
+    44.3621043
+  ],
+  "bounds": [
+    -73.9140518,
+    44.3516881,
+    -73.8595319,
+    44.3725205
+  ],
+  "bearing": 315.0,
+  "zoom": 13.15,
+  "pitch": 0,
+  "unmapped_trails": [
+    "Fox Island",
+    "High Country Road",
+    "Tollhouse",
+    "Pipe Dream"
+  ],
+  "trail_features": 102,
+  "lift_features": 11,
+  "attribution": "\u00a9 OpenStreetMap contributors"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "whiteface-trails",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v && node --test tests/test_match.mjs",
+    "build-geojson": "python3 scripts/build_geojson.py",
+    "fetch-conditions": "python3 scripts/fetch_conditions.py --fetch"
+  }
+}
